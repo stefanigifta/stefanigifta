@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there
+
+Allow me to redirect you to [@stefani-gifta](https://github.com/stefani-gifta/) ヅ
+
+Thanks!
 
 <!--
 **stefanigifta/stefanigifta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
